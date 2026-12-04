@@ -12,6 +12,19 @@ namespace Konsola
         private int _ocenaPolski;
         private int _ocenaAngielski;
 
+        public string Imie
+        {
+            get { return _imie; }
+        }
+        public string Nazwisko
+        {
+            get { return _nazwisko; }
+        }
+        public double Srednia
+        {
+            get { return Math.Round(ObliczSrednia(), 2); }
+        }
+
         public Uczen(string imie, string nazwisko, int ocenaMatematyka, int ocenaPolski, int ocenaAngielski)
         {
             _imie = imie;

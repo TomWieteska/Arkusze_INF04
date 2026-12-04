@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Tomasz Wieteska\\source\\repos\\Egzamin_probny_2026\\Konsola\\Konsola.csproj": {}
+    "C:\\Users\\Tomasz Wieteska\\source\\repos\\TomWieteska\\INF04_Egzamin_probny_2026\\Konsola\\Konsola.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Tomasz Wieteska\\source\\repos\\Egzamin_probny_2026\\Konsola\\Konsola.csproj": {
+    "C:\\Users\\Tomasz Wieteska\\source\\repos\\TomWieteska\\INF04_Egzamin_probny_2026\\Konsola\\Konsola.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Tomasz Wieteska\\source\\repos\\Egzamin_probny_2026\\Konsola\\Konsola.csproj",
+        "projectUniqueName": "C:\\Users\\Tomasz Wieteska\\source\\repos\\TomWieteska\\INF04_Egzamin_probny_2026\\Konsola\\Konsola.csproj",
         "projectName": "Konsola",
-        "projectPath": "C:\\Users\\Tomasz Wieteska\\source\\repos\\Egzamin_probny_2026\\Konsola\\Konsola.csproj",
+        "projectPath": "C:\\Users\\Tomasz Wieteska\\source\\repos\\TomWieteska\\INF04_Egzamin_probny_2026\\Konsola\\Konsola.csproj",
         "packagesPath": "C:\\Users\\Tomasz Wieteska\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Tomasz Wieteska\\source\\repos\\Egzamin_probny_2026\\Konsola\\obj\\",
+        "outputPath": "C:\\Users\\Tomasz Wieteska\\source\\repos\\TomWieteska\\INF04_Egzamin_probny_2026\\Konsola\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

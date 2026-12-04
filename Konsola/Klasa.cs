@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Text;
 
 namespace Konsola
@@ -30,7 +31,10 @@ namespace Konsola
             }
         }      
                
-
+        public List<Uczen> Uczniowie
+        {
+            get { return _uczniowie; }
+        }
         public List<Uczen> UczniowieZagrozeni()
         { 
             var zagrozeni = new List<Uczen>();
