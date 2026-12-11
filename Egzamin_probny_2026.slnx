@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Desktop/Desktop.csproj" />
+  <Project Path="Konsola/Konsola.csproj" />
+</Solution>
