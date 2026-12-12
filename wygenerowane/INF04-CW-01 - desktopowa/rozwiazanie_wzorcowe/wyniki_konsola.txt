@@ -1,3 +1,0 @@
-Podaj liczbę całkowitą (1-3999): Zapis rzymski: MCMXCIV
-Podaj zapis rzymski (wielkie litery): Wartość liczbowa: 42
-
