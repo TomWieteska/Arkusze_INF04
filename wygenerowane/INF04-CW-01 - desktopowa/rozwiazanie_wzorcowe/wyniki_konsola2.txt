@@ -1,0 +1,3 @@
+Podaj liczbę całkowitą (1-3999): Liczba spoza zakresu 1-3999 lub niepoprawne dane
+Podaj zapis rzymski (wielkie litery): Niepoprawny zapis rzymski
+

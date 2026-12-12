@@ -1,0 +1,10 @@
+1..3999 zgodność z wzorcem niezależnym i round-trip, błędy: 0
+poza zakresem: ['', '', '', '']
+niepoprawne: [-1, -1, -1, -1, -1]
+mutacja 'brak odejmowania w na_arabskie': testy wykryły = True (niepowodzeń/błędów: 1)
+mutacja 'zła granica 3999->4000': testy wykryły = True (niepowodzeń/błędów: 1)
+mutacja 'zła granica dolna': testy wykryły = False (niepowodzeń/błędów: 0)
+mutacja 'brak 900 (CM)': testy wykryły = True (niepowodzeń/błędów: 2)
+mutacja 'walidacja znaku usunięta': testy wykryły = True (niepowodzeń/błędów: 1)
+Uwaga: mutacja "zła granica dolna" (liczba < 0 zamiast < 1) jest równoważna - dla 0 pętla nie dopisuje symboli i wynik to tak samo pusty napis; testu nie da się na niej oprzeć.
+GUI: wszystkie asercje scenariuszy OK; bg= #FFF8DC resizable= (0, 0)
